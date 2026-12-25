@@ -58,6 +58,7 @@
       <strong>Effective Date:</strong> December 25, 2026<br>
       <strong>Last Updated:</strong> December 25, 2026
     </p>
+
     <div class="note">
       <strong>Summary:</strong> Smart Calculator is designed with an offline-first approach. Calculation history, PIN/lock settings, hashed recovery code verification data, and private vault files are intended to stay on your device unless you explicitly export or share them yourself.
     </div>
@@ -76,7 +77,7 @@
     <ul>
       <li><strong>Calculations &amp; Preferences:</strong> Basic calculator inputs, themes, and UI settings are stored locally on your device.</li>
       <li><strong>Hidden / Vaulted Files:</strong> Photos, videos, or documents moved into the vault remain inside your device's local app storage until you unhide, export, or delete them.</li>
-      <li><strong>Offline Recovery Code (Hashed Locally):</strong> When you set a vault PIN, the app generates an 8-digit recovery code on your device and stores only a salted cryptographic hash (along with failed-attempt lockout state) locally. We do not transmit or store your recovery code on any server.</li>
+      <li><strong>Offline Recovery Code (Hashed Locally):</strong> When you set a vault PIN, the app generates an 8-digit recovery code on your device and stores only a salted cryptographic hash (along with failed-attempt lockout state) locally. Entering the recovery code followed by <code>=</code> on the calculator opens recovery options (Change PIN or Reset Vault). We do not transmit or store your recovery code on any server.</li>
       <li><strong>No Automatic Cloud Backup by Developer:</strong> We do not silently upload your private vault media or recovery details to developer-controlled servers.</li>
     </ul>
 
@@ -94,7 +95,7 @@
 
     <h2>6. Data Security</h2>
     <p>
-      We rely on Android sandboxing, salted password/recovery hashing, rate-limiting/lockouts, and local protections to reduce unauthorized access. However, no local storage or mobile device is completely immune to malware, root compromise, or physical access. Keep your device OS updated, avoid saving screenshots of your recovery code in synced galleries/cloud backups, and do not share your PIN or recovery code with anyone. Losing both your PIN and recovery code may require a full vault reset that permanently deletes hidden files.
+      We rely on Android sandboxing, <code>FLAG_SECURE</code> screen protection (which blocks screenshots and restricts recent-app capture inside the app), salted password/recovery hashing, rate-limiting/lockouts, and local protections to reduce unauthorized access. However, no local storage or mobile device is completely immune to malware, root compromise, or physical access. Keep your device OS updated, write down your recovery code on a secure offline note, and do not share your PIN or recovery code with anyone. Losing both your PIN and recovery code may require a full vault reset that permanently deletes hidden files.
     </p>
 
     <h2>7. Data Retention, Export, and Deletion</h2>
