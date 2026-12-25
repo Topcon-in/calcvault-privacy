@@ -58,38 +58,30 @@
       <strong>Effective Date:</strong> December 25, 2026<br>
       <strong>Last Updated:</strong> December 25, 2026
     </p>
-
     <div class="note">
-      <strong>Summary:</strong> Smart Calculator is designed with an offline-first approach. Calculation history,
-      PIN/lock settings, and private vault files are intended to stay on your device unless you
-      explicitly export or share them yourself.
+      <strong>Summary:</strong> Smart Calculator is designed with an offline-first approach. Calculation history, PIN/lock settings, hashed recovery code verification data, and private vault files are intended to stay on your device unless you explicitly export or share them yourself.
     </div>
 
     <h2>1. Scope and Acceptance</h2>
     <p>
-      This Privacy Policy explains how <strong>Smart Calculator</strong> (<code>com.galaxysengine.calcvault</code>)
-      handles information when you install, open, or use the application on Android. By using the app,
-      you agree to the practices described in this policy.
+      This Privacy Policy explains how <strong>Smart Calculator</strong> (<code>com.galaxysengine.calcvault</code>) handles information when you install, open, or use the application on Android. By using the app, you agree to the practices described in this policy.
     </p>
 
     <h2>2. Information We Do Not Collect on Our Servers</h2>
     <p>
-      We do not operate a backend account system for Smart Calculator, and we do not ask you to register
-      with your name, email address, phone number, or government ID to perform calculations or use
-      local vault features.
+      We do not operate a backend account system for Smart Calculator, and we do not ask you to register with your name, email address, phone number, or government ID to perform calculations or use local vault features.
     </p>
 
     <h2>3. Local Storage and Private Vault Data</h2>
     <ul>
       <li><strong>Calculations &amp; Preferences:</strong> Basic calculator inputs, themes, and UI settings are stored locally on your device.</li>
       <li><strong>Hidden / Vaulted Files:</strong> Photos, videos, or documents moved into the vault remain inside your device's local app storage until you unhide, export, or delete them.</li>
-      <li><strong>No Automatic Cloud Backup by Developer:</strong> We do not silently upload your private vault media to developer-controlled servers.</li>
+      <li><strong>Offline Recovery Code (Hashed Locally):</strong> When you set a vault PIN, the app generates an 8-digit recovery code on your device and stores only a salted cryptographic hash (along with failed-attempt lockout state) locally. We do not transmit or store your recovery code on any server.</li>
+      <li><strong>No Automatic Cloud Backup by Developer:</strong> We do not silently upload your private vault media or recovery details to developer-controlled servers.</li>
     </ul>
 
     <h2>4. Permissions and Hardware Access</h2>
-    <p>
-      Depending on the features you trigger, Android may ask for runtime permissions:
-    </p>
+    <p>Depending on the features you trigger, Android may ask for runtime permissions:</p>
     <ul>
       <li><strong>Storage / Media Access:</strong> Used only when you explicitly import files into the vault, view them, export them, or delete them.</li>
       <li><strong>Biometrics / Screen Lock (if enabled):</strong> Handled by Android system APIs; raw biometric templates are never accessible to us.</li>
@@ -97,37 +89,28 @@
 
     <h2>5. Third-Party Services, Ads, and Analytics</h2>
     <p>
-      If a specific release of Smart Calculator includes third-party SDKs (such as advertising networks or
-      crash reporters), those providers may process limited technical identifiers (such as App Set ID,
-      Advertising ID where permitted, IP address, or stack traces) under their own privacy policies.
-      Any active SDKs are disclosed in the Google Play <strong>Data Safety</strong> section for that build.
+      If a specific release of Smart Calculator includes third-party SDKs (such as advertising networks or crash reporters), those providers may process limited technical identifiers (such as App Set ID, Advertising ID where permitted, IP address, or stack traces) under their own privacy policies. Any active SDKs are disclosed in the Google Play <strong>Data Safety</strong> section for that build.
     </p>
 
     <h2>6. Data Security</h2>
     <p>
-      We rely on Android sandboxing and standard local protections to reduce unauthorized access.
-      However, no local storage or mobile device is completely immune to malware, root compromise,
-      or physical access. Keep your device OS updated and do not share your PIN or recovery details.
+      We rely on Android sandboxing, salted password/recovery hashing, rate-limiting/lockouts, and local protections to reduce unauthorized access. However, no local storage or mobile device is completely immune to malware, root compromise, or physical access. Keep your device OS updated, avoid saving screenshots of your recovery code in synced galleries/cloud backups, and do not share your PIN or recovery code with anyone. Losing both your PIN and recovery code may require a full vault reset that permanently deletes hidden files.
     </p>
 
     <h2>7. Data Retention, Export, and Deletion</h2>
     <ul>
-      <li><strong>User Control:</strong> You can delete individual items inside the vault or export them to another location at any time.</li>
-      <li><strong>Uninstalling the App:</strong> Uninstalling Smart Calculator removes app-private local data according to Android OS behavior. Export important files before uninstalling so you do not lose them.</li>
+      <li><strong>User Control:</strong> You can delete individual items inside the vault, export them to another location, or trigger a full vault reset at any time.</li>
+      <li><strong>Uninstalling the App:</strong> Uninstalling Smart Calculator removes app-private local data (including vault files and hashed recovery records) according to Android OS behavior. Export important files before uninstalling so you do not lose them.</li>
     </ul>
 
     <h2>8. Children's Privacy</h2>
     <p>
-      Smart Calculator is not directed to children under the age required by applicable law to consent to
-      data processing without parental involvement. If you are a parent or guardian and believe a
-      child has shared personal information through an external support channel, contact us so we can
-      address it.
+      Smart Calculator is not directed to children under the age required by applicable law to consent to data processing without parental involvement. If you are a parent or guardian and believe a child has shared personal information through an external support channel, contact us so we can address it.
     </p>
 
     <h2>9. Changes to This Privacy Policy</h2>
     <p>
-      We may update this policy when features, legal requirements, or SDK configurations change.
-      Updates will be reflected by changing the <strong>Last Updated</strong> date on this page.
+      We may update this policy when features, legal requirements, or SDK configurations change. Updates will be reflected by changing the <strong>Last Updated</strong> date on this page.
     </p>
 
     <h2>10. Contact Information</h2>
